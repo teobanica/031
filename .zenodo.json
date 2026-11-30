@@ -1,0 +1,12 @@
+{
+  "title": "Questions on finite quantum permutations",
+  "description": "Paper (38 pages, PDF and LaTeX source) and code for its computations. We study the faithful actions of finite quantum groups on finite sets. For the bicrossed product coming from the factorization of the symmetric group into a cycle and a point stabilizer, such an action exists exactly when the number of letters has at least 2 distinct prime factors, and in the first case, of 6 letters, the least number of points is 7. For the twists of finite groups containing the Weyl group of the clock and shift matrices, we characterize classicality, compute the law of the main character, and compute the least faithful degree in prime dimension. For a transitive action, the Haar mass of the derangements is bounded from below in terms of the order and the number of points. At orbit index 5 we determine the possible block sizes of the function algebra, and at indices 5 and 6 the possible diagonal ranks and the orders of the quantum stabilizers. On 4 points we determine the flat covers of all finite transitive actions, prove stationarity at height one, and describe the higher orbitals of the dihedral and dicyclic families. On 6 points the least heights for inner faithfulness and stationarity can differ, and both are unbounded. We also discuss the tori and character detection.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Banica, Teo", "orcid": "0000-0003-4680-0364", "affiliation": "CY Cergy Paris Université"},
+    {"name": "Codex"},
+    {"name": "Opus"}
+  ],
+  "keywords": ["quantum permutation groups", "finite quantum groups", "bicrossed products", "Weyl twists", "derangements", "rank matrices", "flat matrix models", "quantum orbitals", "maximal tori"]
+}
