@@ -1,0 +1,10 @@
+Grid generators at n=6 give stabilizer order 120
+n=6, 2+4: 875 families, surviving generated orders [8]
+n=6, 2+2+2: 2300 families, surviving generated orders [4, 6]
+n=6, 3+3: 45 families, surviving generated orders []
+n=4: excluded all 4 permutations moving T[p]
+n=8: excluded all 4320 permutations moving T[p]
+n=9: excluded all 38880 permutations moving T[p]
+n=15, p=3: odd image verified, coideal dimension 10
+n=45, p=5: odd image verified, coideal dimension 36
+n=225, p=3: odd image verified, coideal dimension 150

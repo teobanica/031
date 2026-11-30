@@ -1,0 +1,13 @@
+Dual E_3 block sizes and multiplicities: {1: 6}
+Dual E_4 block sizes and multiplicities: {1: 8, 4: 1}
+Dual E_5 block sizes and multiplicities: {1: 20, 5: 4}
+Dual E_6 block sizes and multiplicities: {1: 12, 2: 6, 3: 4, 6: 18}
+Dual E_7 block sizes and multiplicities: {1: 42, 7: 102}
+Dual E_8 block sizes and multiplicities: {1: 32, 2: 8, 4: 20, 8: 624}
+All square covers and their stationary marginals checked for k = 2 through 18.
+Square orbital classes checked in degrees 1 through 4, k = 3 through 6, both signs.
+Double cover height 3 weights and 9-point monomial zero atoms checked.
+Classical 4-point cover counts: [1, 1, 4, 3, 24]
+9-point affine fixed point counts: {0: 56, 1: 135, 3: 24, 9: 1}
+Dimension of the common toral kernel for the swap: 4
+4-point twist laws checked, masses at zero: 3/8 1/4 5/8 for S4, A5, KP
